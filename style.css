@@ -1,0 +1,233 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #000000;
+}
+
+.main {
+    height: 105vh;
+    background-image: url("images/back.jpg");
+}
+
+.main .box {
+    width: 100%;
+    position: absolute;
+    top: 0;
+    height: 105vh;
+    opacity: 0.55;
+    background-color: black;
+    background-position: bottom right;
+    background-repeat: none;
+    background-size: max(1200px, 100vw);
+}
+
+nav {
+    position: relative;
+    display: flex;
+    justify-content: space-around;
+    padding: 20px 0px 0px 10px;
+    z-index: 1;
+    align-items: center;
+}
+
+ul {
+    display: flex;
+    align-items: center;
+    color: white;
+}
+
+li {
+    margin: 0px 0px 0px 10px;
+    list-style: none;
+}
+
+.sign-in {
+    width: 77px;
+    height: 32px;
+    background-color: #E50914;
+    padding: 5px;
+    border-radius: 8px;
+    border: 0;
+    cursor: pointer;
+    color: white;
+    font-size: 18px;
+}
+
+select {
+    width: 150px;
+    height: 30px;
+    background-color: #141312;
+    color: white;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+.hero {
+    position: relative;
+    z-index: 1;
+    height: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    color: white;
+    font-family: "Martel Sans", sans-serif;
+}
+
+.hero span {
+    font-size: 48px;
+    font-weight: 900;
+}
+
+.hero span:nth-child(3),
+.hero span:nth-child(4) {
+    font-weight: 400;
+    font-size: 1rem;
+}
+
+.input {
+    margin-top: 10px;
+}
+
+#email {
+    width: 300px;
+    height: 50px;
+    padding: 0px 16px;
+    font-size: 16px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    background-color: #191A1A;
+    color: #ccc;
+}
+
+.input button {
+    width: 150px;
+    height: 50px;
+    background-color: #E50914;
+    color: white;
+    font-size: 16px;
+    font-weight: 700;
+    border: none;
+    border-radius: 2px;
+    cursor: pointer;
+}
+
+.curve {
+    width: 100%;
+    height: 40px;
+    margin-top: -19px;
+    position: relative;
+    z-index: 2;
+}
+
+.curve svg {
+    width: 100%;
+    height: 100%;
+}
+
+.trending-head {
+    font-size: 24px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 
+                 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: white;
+    margin: 15px;
+}
+
+.trending {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.trending img {
+    transition-duration: 1s;
+    padding: 20px;
+}
+
+.trending img:hover {
+    transform: scale(1.05);
+    transition-duration: 2s;
+    transition-timing-function: ease-in-out;
+}
+
+.cards {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card {
+    position: relative;
+    background: linear-gradient(to bottom right, #192246, #210E17);
+    width: 300px;
+    height: 200px;
+    color: white;
+    border-radius: 15px;
+    padding: 14px;
+}
+
+.card-header {
+    font-weight: bold;
+    font-size: 24px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    text-align: center;
+}
+
+.card-content {
+    margin: 30px;
+    font-size: 16px;
+    color: #a59f9f;
+}
+
+.icon {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    font-size: 30px;
+}
+
+@media (max-width:960px) {
+    nav {
+        justify-content: space-between;
+    }
+
+    .logo {
+        width: 100px;
+    }
+
+    .hero {
+        text-align: center;
+    }
+}
+
+@media (max-width:600px) {
+    .hero span {
+        font-size: 32px;
+        line-height: 1.8;
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .input {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #email {
+        width: 280px;
+        height: 45px;
+        margin-bottom: 10px;
+    }
+
+    .input button {
+        width: 280px;
+        height: 45px;
+    }
+}
